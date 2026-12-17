@@ -72,7 +72,7 @@ Follow these steps to run an individual project on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/MERN-Stack-Projects.git
+git clone https://github.com/prathvex/MERN-Stack-Projects.git
 ```
 
 ### 2. Navigate to the Repository
@@ -153,7 +153,7 @@ Computer Engineering | MERN Stack Developer
 
 Interested in Full-Stack Development, Software Engineering, and Artificial Intelligence.
 
-- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+- GitHub: pratham mahavar (https://github.com/prathvex)
 
 ## ⭐ Support
 
